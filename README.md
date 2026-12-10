@@ -21,12 +21,12 @@ All four targets use manual invocation. Codex reads its policy from `agents/open
 
 Devin CLI and OpenCode use `XDG_CONFIG_HOME` when set to an absolute path. On Windows, Devin CLI uses `%APPDATA%\devin\skills`. Other Agent Skills clients can import a skill folder from [skills/](skills) directly. [Agent Skills specification](https://agentskills.io/specification)
 
-## Clean Packt PDF
+## [Clean Packt PDF](skills/clean-packt-pdf/SKILL.md)
 
-The skill takes the original Packt PDF and your instructions for what to remove. It finds matching promotions in the book, removes them and any sections you name, closes layout gaps, renumbers the pages, and updates the TOC and Index in their original fonts. The PDF structure is otherwise unaffected. [Skill folder](skills/clean-packt-pdf) · [SKILL.md](skills/clean-packt-pdf/SKILL.md)
+The skill takes the original Packt PDF and your instructions for what to remove. It finds matching promotions in the book, removes them and any sections you name, closes layout gaps, renumbers the pages, and updates the TOC and Index in their original fonts. The PDF structure is otherwise unaffected.
 
 In your agent's chat, invoke the skill using the shortcut in the table. Attach the original PDF or give its local path. Identify promotions by title, distinctive wording, or page numbers in the original book, and name any chapters or sections you want removed. The agent asks for any details it still needs.
 
-> Use $clean-packt-pdf on `/path/to/Book.pdf`. Remove boxes like the PDF download offer on printed page 4 throughout the book. Also remove Chapter 13 up to the Index.
+> $clean-packt-pdf Please clean up `My Packt Book.pdf`. Remove the promotional boxes that say “Get this book’s PDF version and more” throughout the book. There’s one on printed page 13. Cut Chapter 15 and everything after it up to the Index. Remove the “Share your thoughts” QR section and delete its page if it’s otherwise empty.
 
 The agent inspects the PDF, adapts and runs the Python tools in the book's working directory, and verifies the result. It delivers the cleaned PDF, a cleanup report, and the script used for the run. Your original PDF stays untouched.
