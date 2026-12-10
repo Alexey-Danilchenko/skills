@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.pdf
+*-renders/
+*-inspection.json
+*-cleanup-report.json
+*cleanup_report.json
+*cleanup_inspection.json
+* - Verification Renders/
+* - Inspection.json
+* - Inventory.json
+* - Details.json
+* - Cleanup Report.json

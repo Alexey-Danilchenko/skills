@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clean Packt PDF"
+  short_description: "Clean, compact, and renumber a Packt PDF"
+  default_prompt: "Use $clean-packt-pdf. Ask me for the original PDF and what to remove. I can identify promotions by their wording or by pages in the original book."
+policy:
+  allow_implicit_invocation: false
